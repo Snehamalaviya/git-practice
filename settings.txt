@@ -1,5 +1,1 @@
-<<<<<<< HEAD
 color = green
-=======
-color = blue
->>>>>>> change-color
